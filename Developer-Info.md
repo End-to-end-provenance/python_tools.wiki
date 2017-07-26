@@ -72,12 +72,12 @@ d. Adds “used” edges from intermediate data values to process nodes that dep
 
 Issues and Future Work
 
+See noWorkflow in the use cases directory for examples. (https://github.com/End-to-end-provenance/eep-usecases)
+
 Script --> Issue
 
 mrt/mrt_split_file.py -->Why does line 12, line=line.decode("utf-8") make so much data? The DDG is too large to be opened in DDGExplorer without crashing.
 
 mrt/mrt_without_split.py --> Issue 8
-
-noWorkflow errors in collecting provenance
 
 See issues 2 and 3 for future work.
