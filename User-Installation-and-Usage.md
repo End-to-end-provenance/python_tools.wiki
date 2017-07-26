@@ -1,0 +1,72 @@
+Python provenance in DDGExplorer depends on the project noWorkflow, installed via pip (https://pypi.python.org/pypi/noworkflow).
+
+noWorkflow stores provenance in a database. The file sqlite_to_json.py converts this provenance to a format that can be read by the DDGExplorer application. 
+
+Python scripts can be linked to each other and to R scripts. Use the Display file workflow option to display workflows, and click on the script nodes to see the individual script DDGs.
+
+***
+
+Installation
+1. Install DDGExplorer.
+
+  * RStudio
+
+    i. Packages-->install-->search for RDataTracker
+
+    ii. library(RDataTracker)
+
+    iii. ddg.display()
+
+2. Use conda to create a Python3.5 environment. 
+
+  i. Install conda (https://conda.io/docs/install/quick.html#os-x-miniconda-install)
+
+  ii.Create new environment with Python v3.5 (https://conda.io/docs/py2or3.html)
+
+  iii. conda create –-name python3.5 python=3.5 
+
+  iv. source activate python3.5
+
+3. Install noWorkflow.
+
+  * pip install noWorkflow. (https://pypi.python.org/pypi/noworkflow)
+
+4. Get python_tools.
+
+  * git clone https://github.com/End-to-end-provenance/python_tools 
+ 
+***
+
+Usage
+
+[Video]
+
+Get the noworkflow directory from https://github.com/End-to-end-provenance/eep-usecases/tree/master/src. 
+
+1. Remember to activate Python 3.5 environment by running: source activate python3.5 
+
+2. Navigate to the project directory/scripts or wherever the script is located.
+
+3. Run the script using noWorkflow. See https://github.com/gems-uff/noworkflow/wiki for more details on noWorkflow usage. 
+
+* now run script.py
+
+4. Run sql_to_json.py.
+
+* now list
+
+i. Find the trial number in the database that corresponds to the desired script
+
+* python /path/to/python_tools/noWorkflow/sql_to_json.py trial_num
+
+i. output path will be printed: project_directory/python_prov/script.json
+
+2. Open the DDG in DDGExplorer
+
+• Open from file option
+
+• Display file workflow option
+
+Usage Notes
+
+Use the pandas module (https://pypi.python.org/pypi/pandas/) instead of the csv module for reading and writing to files. See the files write_pandas.py and read_pandas.py in the project_demo directory for example usage of the pandas module. See Issue 9. https://github.com/End-to-end-provenance/python_tools/issues/9
