@@ -39,7 +39,7 @@ Installation
 
 Usage
 
-[Video]
+[![Tutorial](https://img.youtube.com/vi/bfweSCcF1mc/0.jpg)](https://www.youtube.com/watch?v=bfweSCcF1mc "now to ddg")
 
 Get the noworkflow directory from https://github.com/End-to-end-provenance/eep-usecases/tree/master/src. 
 
@@ -61,7 +61,7 @@ i. Find the trial number in the database that corresponds to the desired script
 
 i. output path will be printed: project_directory/python_prov/script.json
 
-2. Open the DDG in DDGExplorer
+5. Open the DDG in DDGExplorer
 
 • Open from file option
 
