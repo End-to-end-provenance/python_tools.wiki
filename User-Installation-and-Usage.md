@@ -41,7 +41,7 @@ Usage
 
 [![Tutorial](https://img.youtube.com/vi/bfweSCcF1mc/0.jpg)](https://www.youtube.com/watch?v=bfweSCcF1mc "now to ddg")
 
-Get the noworkflow directory from https://github.com/End-to-end-provenance/eep-usecases/tree/master/src. 
+Get the noWorkflow directory from https://github.com/End-to-end-provenance/eep-usecases. 
 
 1. Remember to activate Python 3.5 environment by running: source activate python3.5 
 
