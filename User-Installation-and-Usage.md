@@ -1,13 +1,13 @@
-Python provenance in DDGExplorer depends on the project noWorkflow, installed via pip (https://pypi.python.org/pypi/noworkflow).
+Python provenance in DDG Explorer depends on the project noWorkflow, installed via pip (https://pypi.python.org/pypi/noworkflow).
 
-noWorkflow stores provenance in a database. The file sqlite_to_json.py converts this provenance to a format that can be read by the DDGExplorer application. 
+noWorkflow stores provenance in a database. The file sqlite_to_json.py converts this provenance to a format that can be read by the DDG Explorer application. 
 
 Python scripts can be linked to each other and to R scripts. Use the Display file workflow option to display workflows, and click on the script nodes to see the individual script DDGs.
 
 ***
 
 Installation
-1. Install DDGExplorer.
+1. Install DDG Explorer.
 
   * https://github.com/End-to-end-provenance/DDG-Explorer
 
