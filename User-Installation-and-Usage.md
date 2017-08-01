@@ -9,23 +9,23 @@ Python scripts can be linked to each other and to R scripts. Use the Display fil
 Installation
 1. Install DDGExplorer.
 
+  * https://github.com/End-to-end-provenance/DDG-Explorer
+
   * RStudio
 
     i. Packages-->install-->search for RDataTracker
 
     ii. library(RDataTracker)
 
-    iii. ddg.display()
-
 2. Use conda to create a Python3.5 environment. 
 
-  i. Install conda (https://conda.io/docs/install/quick.html#os-x-miniconda-install)
+      i. Install conda (https://conda.io/docs/install/quick.html#os-x-miniconda-install)
 
-  ii.Create new environment with Python v3.5 (https://conda.io/docs/py2or3.html)
+      ii. Create new environment with Python v3.5 (https://conda.io/docs/py2or3.html)
 
-  iii. conda create –-name python3.5 python=3.5 
+          conda create –-name python3.5 python=3.5 
 
-  iv. source activate python3.5
+          source activate python3.5
 
 3. Install noWorkflow.
 
@@ -43,23 +43,43 @@ Usage
 
 Get the noWorkflow directory from https://github.com/End-to-end-provenance/eep-usecases. 
 
-1. Remember to activate Python 3.5 environment by running: source activate python3.5 
+1. Remember to activate Python 3.5 environment by running:
+    
+        source activate python3.5 
 
 2. Navigate to the project directory/scripts or wherever the script is located.
 
 3. Run the script using noWorkflow. See https://github.com/gems-uff/noworkflow/wiki for more details on noWorkflow usage. 
 
-* now run script.py
+        now run script.py
 
 4. Run sql_to_json.py.
 
-* now list
+    i. Find the trial number in the database that corresponds to the desired script
+      
+         now list
 
-i. Find the trial number in the database that corresponds to the desired script
+      The output will look something like this:
 
-* python /path/to/python_tools/noWorkflow/sql_to_json.py trial_num
+      ![](https://user-images.githubusercontent.com/15007454/28838443-59494068-76be-11e7-916f-43987a65d2e8.png)
 
-i. output path will be printed: project_directory/python_prov/script.json
+      first.py has trial number 1.
+
+      Once more scripts have been run, it will look something like this:
+
+      ![](https://user-images.githubusercontent.com/15007454/28838255-d98bf3a2-76bd-11e7-8c4c-54e1ef77882b.png)
+
+      Find the desired script name and the associated trial number in the list. If there are multiple entries in the list for the same script, use the most recent trial number. For example, to get provenance for last.py, use trial number 3.
+
+      If a trial does not have a Finish time, like trial 2 in the next example, the tool will not work.
+
+      ![](https://user-images.githubusercontent.com/15007454/28838254-d988c196-76bd-11e7-88ca-c65211103457.png)
+
+   ii. Use the trial number and sql_to_json to translate the provenance. 
+
+          python /path/to/python_tools/noWorkflow/sql_to_json.py <trial_num>
+
+   iii. The output path will be printed: project_directory/python_prov/script.json
 
 5. Open the DDG in DDGExplorer
 
