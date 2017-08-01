@@ -2,7 +2,7 @@ noWorkflow uses the AST module to store static and dynamic fine-grained provenan
 
 noWorkflow runs on Python v3.5
 
-The file sqlite_to_json.py queries the noWorkflow database for information and converts this information to a Prov-JSON format that can be read by DDGExplorer. It also uses this information to record relevant information about the Python script into the hashtable to allow for workflow provenance. Like RDataTracker, it stores intermediate datasets in directories in the data directories.
+The file sqlite_to_json.py queries the noWorkflow database for information and converts this information to a Prov-JSON format that can be read by DDG Explorer. It also uses this information to record relevant information about the Python script into the hashtable to allow for workflow provenance. Like RDataTracker, it stores intermediate datasets in directories in the data directories.
 
 Workflows
 
