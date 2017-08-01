@@ -69,7 +69,7 @@ Get the noWorkflow directory from https://github.com/End-to-end-provenance/eep-u
 
       ![](https://user-images.githubusercontent.com/15007454/28838255-d98bf3a2-76bd-11e7-8c4c-54e1ef77882b.png)
 
-      Find the desired script name and the associated trial number in the list. If there are multiple entries in the list for the same script, use the most recent trial number. For example, to get provenance for last.py, use trial number 3.
+      Find the desired script name and the associated trial number in the list. If there are multiple entries in the list for the same script, use the most recent trial number. For example, to record provenance for last.py, use trial number 3.
 
       If a trial does not have a Finish time, like trial 2 in the next example, the tool will not work.
 
@@ -81,7 +81,7 @@ Get the noWorkflow directory from https://github.com/End-to-end-provenance/eep-u
 
    iii. The output path will be printed: project_directory/python_prov/script.json
 
-5. Open the DDG in DDGExplorer
+5. Open the DDG in DDG Explorer
 
 • Open from file option
 
