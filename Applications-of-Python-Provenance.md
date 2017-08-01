@@ -3,7 +3,6 @@ As a case study for the uses of Python provenance, I tested the provenance trans
 Script: sap_flow in eep-usecases/noWorkflow/scripts
 
 Open /python_prov/sap_flow.json in DDG Explorer
-https://youtu.be/Poq1S4nYpYY
 
 [![Tutorial](https://img.youtube.com/vi/Poq1S4nYpYY/0.jpg)](https://www.youtube.com/watch?v=Poq1S4nYpYY "sensors DDG")
 
